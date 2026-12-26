@@ -1,0 +1,4 @@
+interface:
+  display_name: "REA Blender"
+  short_description: "Recreate visual references as editable 3D scenes"
+  default_prompt: "Use $rea-blender to recreate my reference as an editable Blender scene."
