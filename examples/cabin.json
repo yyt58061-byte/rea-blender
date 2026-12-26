@@ -1,0 +1,2315 @@
+{
+  "resolution": [
+    800,
+    680
+  ],
+  "world": "#b5d0dc",
+  "materials": {
+    "base": {
+      "color": "#344658"
+    },
+    "grass": {
+      "color": "#72a660"
+    },
+    "stone": {
+      "color": "#9c998c"
+    },
+    "wall": {
+      "color": "#e9b16f"
+    },
+    "roof": {
+      "color": "#397e81"
+    },
+    "roofline": {
+      "color": "#28595e"
+    },
+    "trim": {
+      "color": "#f7e4b9"
+    },
+    "wood": {
+      "color": "#8e4e30"
+    },
+    "gold": {
+      "color": "#d6a340",
+      "metallic": 0.7
+    },
+    "glass": {
+      "color": "#80c9d4",
+      "roughness": 0.2
+    },
+    "tileA": {
+      "color": "#34777c",
+      "roughness": 0.62
+    },
+    "tileB": {
+      "color": "#408287",
+      "roughness": 0.58
+    },
+    "tileC": {
+      "color": "#478b8b",
+      "roughness": 0.65
+    },
+    "siding": {
+      "color": "#c78f58",
+      "roughness": 0.75
+    },
+    "leaf": {
+      "color": "#54874d",
+      "roughness": 0.8
+    },
+    "flower": {
+      "color": "#e69b66",
+      "roughness": 0.7
+    }
+  },
+  "objects": [
+    {
+      "name": "Terrain base",
+      "type": "cylinder",
+      "location": [
+        0,
+        0,
+        -0.3
+      ],
+      "scale": [
+        3.3,
+        3.3,
+        0.24
+      ],
+      "material": "base",
+      "bevel": 0.05
+    },
+    {
+      "name": "Grass top",
+      "type": "cylinder",
+      "location": [
+        0,
+        0,
+        -0.035
+      ],
+      "scale": [
+        3.18,
+        3.18,
+        0.045
+      ],
+      "material": "grass"
+    },
+    {
+      "name": "Foundation",
+      "type": "cube",
+      "location": [
+        0,
+        0,
+        0.14
+      ],
+      "scale": [
+        1.65,
+        1.15,
+        0.14
+      ],
+      "material": "stone",
+      "bevel": 0.06
+    },
+    {
+      "name": "Walls",
+      "type": "cube",
+      "location": [
+        0,
+        0,
+        1.08
+      ],
+      "scale": [
+        1.52,
+        1.02,
+        0.85
+      ],
+      "material": "wall",
+      "bevel": 0.04
+    },
+    {
+      "name": "Roof",
+      "type": "mesh",
+      "location": [
+        0,
+        0,
+        1.91
+      ],
+      "vertices": [
+        [
+          -1.8,
+          -1.28,
+          0
+        ],
+        [
+          1.8,
+          -1.28,
+          0
+        ],
+        [
+          1.8,
+          1.28,
+          0
+        ],
+        [
+          -1.8,
+          1.28,
+          0
+        ],
+        [
+          -1.8,
+          0,
+          0.82
+        ],
+        [
+          1.8,
+          0,
+          0.82
+        ]
+      ],
+      "faces": [
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          2
+        ],
+        [
+          0,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "material": "roof",
+      "bevel": 0.025
+    },
+    {
+      "name": "Door frame",
+      "type": "cube",
+      "location": [
+        0,
+        -1.045,
+        0.92
+      ],
+      "scale": [
+        0.42,
+        0.055,
+        0.68
+      ],
+      "material": "trim",
+      "bevel": 0.04
+    },
+    {
+      "name": "Door",
+      "type": "cube",
+      "location": [
+        0,
+        -1.11,
+        0.89
+      ],
+      "scale": [
+        0.34,
+        0.04,
+        0.59
+      ],
+      "material": "wood",
+      "bevel": 0.04
+    },
+    {
+      "name": "Door knob",
+      "type": "sphere",
+      "location": [
+        0.23,
+        -1.17,
+        0.92
+      ],
+      "scale": [
+        0.06,
+        0.04,
+        0.06
+      ],
+      "material": "gold",
+      "smooth": true
+    },
+    {
+      "name": "Window frame -1.02",
+      "type": "cube",
+      "location": [
+        -1.02,
+        -1.06,
+        1.25
+      ],
+      "scale": [
+        0.37,
+        0.06,
+        0.38
+      ],
+      "material": "trim",
+      "bevel": 0.04
+    },
+    {
+      "name": "Window pane -1.02",
+      "type": "cube",
+      "location": [
+        -1.02,
+        -1.13,
+        1.25
+      ],
+      "scale": [
+        0.29,
+        0.025,
+        0.3
+      ],
+      "material": "glass",
+      "bevel": 0.03
+    },
+    {
+      "name": "Mullion -1.02",
+      "type": "cube",
+      "location": [
+        -1.02,
+        -1.17,
+        1.25
+      ],
+      "scale": [
+        0.025,
+        0.025,
+        0.3
+      ],
+      "material": "trim"
+    },
+    {
+      "name": "Sill -1.02",
+      "type": "cube",
+      "location": [
+        -1.02,
+        -1.17,
+        0.88
+      ],
+      "scale": [
+        0.4,
+        0.13,
+        0.05
+      ],
+      "material": "wood",
+      "bevel": 0.03
+    },
+    {
+      "name": "Window frame 1.02",
+      "type": "cube",
+      "location": [
+        1.02,
+        -1.06,
+        1.25
+      ],
+      "scale": [
+        0.37,
+        0.06,
+        0.38
+      ],
+      "material": "trim",
+      "bevel": 0.04
+    },
+    {
+      "name": "Window pane 1.02",
+      "type": "cube",
+      "location": [
+        1.02,
+        -1.13,
+        1.25
+      ],
+      "scale": [
+        0.29,
+        0.025,
+        0.3
+      ],
+      "material": "glass",
+      "bevel": 0.03
+    },
+    {
+      "name": "Mullion 1.02",
+      "type": "cube",
+      "location": [
+        1.02,
+        -1.17,
+        1.25
+      ],
+      "scale": [
+        0.025,
+        0.025,
+        0.3
+      ],
+      "material": "trim"
+    },
+    {
+      "name": "Sill 1.02",
+      "type": "cube",
+      "location": [
+        1.02,
+        -1.17,
+        0.88
+      ],
+      "scale": [
+        0.4,
+        0.13,
+        0.05
+      ],
+      "material": "wood",
+      "bevel": 0.03
+    },
+    {
+      "name": "Chimney",
+      "type": "cube",
+      "location": [
+        1.1,
+        0.32,
+        2.55
+      ],
+      "scale": [
+        0.2,
+        0.22,
+        0.47
+      ],
+      "material": "stone",
+      "bevel": 0.05
+    },
+    {
+      "name": "Chimney cap",
+      "type": "cube",
+      "location": [
+        1.1,
+        0.32,
+        3.01
+      ],
+      "scale": [
+        0.27,
+        0.29,
+        0.09
+      ],
+      "material": "base",
+      "bevel": 0.04
+    },
+    {
+      "name": "Tile -1 0 0",
+      "type": "cube",
+      "location": [
+        -1.56,
+        -0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 0 1",
+      "type": "cube",
+      "location": [
+        -1.115,
+        -0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 0 2",
+      "type": "cube",
+      "location": [
+        -0.67,
+        -0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 0 3",
+      "type": "cube",
+      "location": [
+        -0.2250000000000001,
+        -0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 0 4",
+      "type": "cube",
+      "location": [
+        0.21999999999999997,
+        -0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 0 5",
+      "type": "cube",
+      "location": [
+        0.665,
+        -0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 0 6",
+      "type": "cube",
+      "location": [
+        1.1099999999999999,
+        -0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 0 7",
+      "type": "cube",
+      "location": [
+        1.5550000000000002,
+        -0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 1 0",
+      "type": "cube",
+      "location": [
+        -1.5250000000000001,
+        -0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 1 1",
+      "type": "cube",
+      "location": [
+        -1.08,
+        -0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 1 2",
+      "type": "cube",
+      "location": [
+        -0.635,
+        -0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 1 3",
+      "type": "cube",
+      "location": [
+        -0.19000000000000009,
+        -0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 1 4",
+      "type": "cube",
+      "location": [
+        0.255,
+        -0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 1 5",
+      "type": "cube",
+      "location": [
+        0.7000000000000001,
+        -0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 1 6",
+      "type": "cube",
+      "location": [
+        1.1449999999999998,
+        -0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 1 7",
+      "type": "cube",
+      "location": [
+        1.59,
+        -0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 2 0",
+      "type": "cube",
+      "location": [
+        -1.56,
+        -0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 2 1",
+      "type": "cube",
+      "location": [
+        -1.115,
+        -0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 2 2",
+      "type": "cube",
+      "location": [
+        -0.67,
+        -0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 2 3",
+      "type": "cube",
+      "location": [
+        -0.2250000000000001,
+        -0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 2 4",
+      "type": "cube",
+      "location": [
+        0.21999999999999997,
+        -0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 2 5",
+      "type": "cube",
+      "location": [
+        0.665,
+        -0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 2 6",
+      "type": "cube",
+      "location": [
+        1.1099999999999999,
+        -0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 2 7",
+      "type": "cube",
+      "location": [
+        1.5550000000000002,
+        -0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 3 0",
+      "type": "cube",
+      "location": [
+        -1.5250000000000001,
+        -1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 3 1",
+      "type": "cube",
+      "location": [
+        -1.08,
+        -1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 3 2",
+      "type": "cube",
+      "location": [
+        -0.635,
+        -1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 3 3",
+      "type": "cube",
+      "location": [
+        -0.19000000000000009,
+        -1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 3 4",
+      "type": "cube",
+      "location": [
+        0.255,
+        -1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 3 5",
+      "type": "cube",
+      "location": [
+        0.7000000000000001,
+        -1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 3 6",
+      "type": "cube",
+      "location": [
+        1.1449999999999998,
+        -1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile -1 3 7",
+      "type": "cube",
+      "location": [
+        1.59,
+        -1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 0 0",
+      "type": "cube",
+      "location": [
+        -1.56,
+        0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 0 1",
+      "type": "cube",
+      "location": [
+        -1.115,
+        0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 0 2",
+      "type": "cube",
+      "location": [
+        -0.67,
+        0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 0 3",
+      "type": "cube",
+      "location": [
+        -0.2250000000000001,
+        0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 0 4",
+      "type": "cube",
+      "location": [
+        0.21999999999999997,
+        0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 0 5",
+      "type": "cube",
+      "location": [
+        0.665,
+        0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 0 6",
+      "type": "cube",
+      "location": [
+        1.1099999999999999,
+        0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 0 7",
+      "type": "cube",
+      "location": [
+        1.5550000000000002,
+        0.16,
+        2.6625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 1 0",
+      "type": "cube",
+      "location": [
+        -1.5250000000000001,
+        0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 1 1",
+      "type": "cube",
+      "location": [
+        -1.08,
+        0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 1 2",
+      "type": "cube",
+      "location": [
+        -0.635,
+        0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 1 3",
+      "type": "cube",
+      "location": [
+        -0.19000000000000009,
+        0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 1 4",
+      "type": "cube",
+      "location": [
+        0.255,
+        0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 1 5",
+      "type": "cube",
+      "location": [
+        0.7000000000000001,
+        0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 1 6",
+      "type": "cube",
+      "location": [
+        1.1449999999999998,
+        0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 1 7",
+      "type": "cube",
+      "location": [
+        1.59,
+        0.47,
+        2.46390625
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 2 0",
+      "type": "cube",
+      "location": [
+        -1.56,
+        0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 2 1",
+      "type": "cube",
+      "location": [
+        -1.115,
+        0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 2 2",
+      "type": "cube",
+      "location": [
+        -0.67,
+        0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 2 3",
+      "type": "cube",
+      "location": [
+        -0.2250000000000001,
+        0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 2 4",
+      "type": "cube",
+      "location": [
+        0.21999999999999997,
+        0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 2 5",
+      "type": "cube",
+      "location": [
+        0.665,
+        0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 2 6",
+      "type": "cube",
+      "location": [
+        1.1099999999999999,
+        0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 2 7",
+      "type": "cube",
+      "location": [
+        1.5550000000000002,
+        0.78,
+        2.2653125000000003
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 3 0",
+      "type": "cube",
+      "location": [
+        -1.5250000000000001,
+        1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 3 1",
+      "type": "cube",
+      "location": [
+        -1.08,
+        1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 3 2",
+      "type": "cube",
+      "location": [
+        -0.635,
+        1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 3 3",
+      "type": "cube",
+      "location": [
+        -0.19000000000000009,
+        1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 3 4",
+      "type": "cube",
+      "location": [
+        0.255,
+        1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 3 5",
+      "type": "cube",
+      "location": [
+        0.7000000000000001,
+        1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileB",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 3 6",
+      "type": "cube",
+      "location": [
+        1.1449999999999998,
+        1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileA",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Tile 1 3 7",
+      "type": "cube",
+      "location": [
+        1.59,
+        1.0899999999999999,
+        2.06671875
+      ],
+      "scale": [
+        0.216,
+        0.19,
+        0.025
+      ],
+      "material": "tileC",
+      "rotation": [
+        -32.65,
+        0,
+        0
+      ],
+      "bevel": 0.012
+    },
+    {
+      "name": "Front siding 0",
+      "type": "cube",
+      "location": [
+        0,
+        -1.025,
+        0.43
+      ],
+      "scale": [
+        1.49,
+        0.012,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Side siding 0",
+      "type": "cube",
+      "location": [
+        1.525,
+        0,
+        0.43
+      ],
+      "scale": [
+        0.012,
+        1,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Front siding 1",
+      "type": "cube",
+      "location": [
+        0,
+        -1.025,
+        0.675
+      ],
+      "scale": [
+        1.49,
+        0.012,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Side siding 1",
+      "type": "cube",
+      "location": [
+        1.525,
+        0,
+        0.675
+      ],
+      "scale": [
+        0.012,
+        1,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Front siding 2",
+      "type": "cube",
+      "location": [
+        0,
+        -1.025,
+        0.9199999999999999
+      ],
+      "scale": [
+        1.49,
+        0.012,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Side siding 2",
+      "type": "cube",
+      "location": [
+        1.525,
+        0,
+        0.9199999999999999
+      ],
+      "scale": [
+        0.012,
+        1,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Front siding 3",
+      "type": "cube",
+      "location": [
+        0,
+        -1.025,
+        1.165
+      ],
+      "scale": [
+        1.49,
+        0.012,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Side siding 3",
+      "type": "cube",
+      "location": [
+        1.525,
+        0,
+        1.165
+      ],
+      "scale": [
+        0.012,
+        1,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Front siding 4",
+      "type": "cube",
+      "location": [
+        0,
+        -1.025,
+        1.41
+      ],
+      "scale": [
+        1.49,
+        0.012,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Side siding 4",
+      "type": "cube",
+      "location": [
+        1.525,
+        0,
+        1.41
+      ],
+      "scale": [
+        0.012,
+        1,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Front siding 5",
+      "type": "cube",
+      "location": [
+        0,
+        -1.025,
+        1.655
+      ],
+      "scale": [
+        1.49,
+        0.012,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Side siding 5",
+      "type": "cube",
+      "location": [
+        1.525,
+        0,
+        1.655
+      ],
+      "scale": [
+        0.012,
+        1,
+        0.012
+      ],
+      "material": "siding"
+    },
+    {
+      "name": "Window crossbar -1.02",
+      "type": "cube",
+      "location": [
+        -1.02,
+        -1.17,
+        1.25
+      ],
+      "scale": [
+        0.29,
+        0.025,
+        0.022
+      ],
+      "material": "trim"
+    },
+    {
+      "name": "Window crossbar 1.02",
+      "type": "cube",
+      "location": [
+        1.02,
+        -1.17,
+        1.25
+      ],
+      "scale": [
+        0.29,
+        0.025,
+        0.022
+      ],
+      "material": "trim"
+    },
+    {
+      "name": "Entry step",
+      "type": "cube",
+      "location": [
+        0,
+        -1.36,
+        0.16
+      ],
+      "scale": [
+        0.58,
+        0.34,
+        0.12
+      ],
+      "material": "stone",
+      "bevel": 0.035
+    },
+    {
+      "name": "Path stone 0",
+      "type": "cylinder",
+      "location": [
+        0,
+        -1.85,
+        0.035
+      ],
+      "scale": [
+        0.28,
+        0.17,
+        0.035
+      ],
+      "material": "stone",
+      "bevel": 0.025
+    },
+    {
+      "name": "Path stone 1",
+      "type": "cylinder",
+      "location": [
+        0,
+        -2.24,
+        0.035
+      ],
+      "scale": [
+        0.28,
+        0.17,
+        0.035
+      ],
+      "material": "stone",
+      "bevel": 0.025
+    },
+    {
+      "name": "Path stone 2",
+      "type": "cylinder",
+      "location": [
+        0,
+        -2.63,
+        0.035
+      ],
+      "scale": [
+        0.28,
+        0.17,
+        0.035
+      ],
+      "material": "stone",
+      "bevel": 0.025
+    },
+    {
+      "name": "Planter -1.15",
+      "type": "cube",
+      "location": [
+        -1.15,
+        -1.45,
+        0.22
+      ],
+      "scale": [
+        0.37,
+        0.16,
+        0.18
+      ],
+      "material": "wood",
+      "bevel": 0.04
+    },
+    {
+      "name": "Leaf -1.15 0",
+      "type": "sphere",
+      "location": [
+        -1.4,
+        -1.45,
+        0.48
+      ],
+      "scale": [
+        0.13,
+        0.13,
+        0.22
+      ],
+      "material": "leaf",
+      "smooth": true
+    },
+    {
+      "name": "Flower -1.15 0",
+      "type": "sphere",
+      "location": [
+        -1.4,
+        -1.45,
+        0.66
+      ],
+      "scale": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "material": "flower",
+      "smooth": true
+    },
+    {
+      "name": "Leaf -1.15 1",
+      "type": "sphere",
+      "location": [
+        -1.23,
+        -1.45,
+        0.48
+      ],
+      "scale": [
+        0.13,
+        0.13,
+        0.22
+      ],
+      "material": "leaf",
+      "smooth": true
+    },
+    {
+      "name": "Flower -1.15 1",
+      "type": "sphere",
+      "location": [
+        -1.23,
+        -1.45,
+        0.72
+      ],
+      "scale": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "material": "flower",
+      "smooth": true
+    },
+    {
+      "name": "Leaf -1.15 2",
+      "type": "sphere",
+      "location": [
+        -1.0599999999999998,
+        -1.45,
+        0.48
+      ],
+      "scale": [
+        0.13,
+        0.13,
+        0.22
+      ],
+      "material": "leaf",
+      "smooth": true
+    },
+    {
+      "name": "Flower -1.15 2",
+      "type": "sphere",
+      "location": [
+        -1.0599999999999998,
+        -1.45,
+        0.66
+      ],
+      "scale": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "material": "flower",
+      "smooth": true
+    },
+    {
+      "name": "Leaf -1.15 3",
+      "type": "sphere",
+      "location": [
+        -0.8899999999999999,
+        -1.45,
+        0.48
+      ],
+      "scale": [
+        0.13,
+        0.13,
+        0.22
+      ],
+      "material": "leaf",
+      "smooth": true
+    },
+    {
+      "name": "Flower -1.15 3",
+      "type": "sphere",
+      "location": [
+        -0.8899999999999999,
+        -1.45,
+        0.72
+      ],
+      "scale": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "material": "flower",
+      "smooth": true
+    },
+    {
+      "name": "Planter 1.15",
+      "type": "cube",
+      "location": [
+        1.15,
+        -1.45,
+        0.22
+      ],
+      "scale": [
+        0.37,
+        0.16,
+        0.18
+      ],
+      "material": "wood",
+      "bevel": 0.04
+    },
+    {
+      "name": "Leaf 1.15 0",
+      "type": "sphere",
+      "location": [
+        0.8999999999999999,
+        -1.45,
+        0.48
+      ],
+      "scale": [
+        0.13,
+        0.13,
+        0.22
+      ],
+      "material": "leaf",
+      "smooth": true
+    },
+    {
+      "name": "Flower 1.15 0",
+      "type": "sphere",
+      "location": [
+        0.8999999999999999,
+        -1.45,
+        0.66
+      ],
+      "scale": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "material": "flower",
+      "smooth": true
+    },
+    {
+      "name": "Leaf 1.15 1",
+      "type": "sphere",
+      "location": [
+        1.0699999999999998,
+        -1.45,
+        0.48
+      ],
+      "scale": [
+        0.13,
+        0.13,
+        0.22
+      ],
+      "material": "leaf",
+      "smooth": true
+    },
+    {
+      "name": "Flower 1.15 1",
+      "type": "sphere",
+      "location": [
+        1.0699999999999998,
+        -1.45,
+        0.72
+      ],
+      "scale": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "material": "flower",
+      "smooth": true
+    },
+    {
+      "name": "Leaf 1.15 2",
+      "type": "sphere",
+      "location": [
+        1.24,
+        -1.45,
+        0.48
+      ],
+      "scale": [
+        0.13,
+        0.13,
+        0.22
+      ],
+      "material": "leaf",
+      "smooth": true
+    },
+    {
+      "name": "Flower 1.15 2",
+      "type": "sphere",
+      "location": [
+        1.24,
+        -1.45,
+        0.66
+      ],
+      "scale": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "material": "flower",
+      "smooth": true
+    },
+    {
+      "name": "Leaf 1.15 3",
+      "type": "sphere",
+      "location": [
+        1.41,
+        -1.45,
+        0.48
+      ],
+      "scale": [
+        0.13,
+        0.13,
+        0.22
+      ],
+      "material": "leaf",
+      "smooth": true
+    },
+    {
+      "name": "Flower 1.15 3",
+      "type": "sphere",
+      "location": [
+        1.41,
+        -1.45,
+        0.72
+      ],
+      "scale": [
+        0.075,
+        0.075,
+        0.075
+      ],
+      "material": "flower",
+      "smooth": true
+    }
+  ]
+}
